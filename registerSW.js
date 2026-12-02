@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/belfry-plan/sw.js', { scope: '/belfry-plan/' })})}
